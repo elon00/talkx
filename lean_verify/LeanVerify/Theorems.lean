@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms talkx_reentrancy_blocked
+#print axioms talkx_underpaid_rejected
+#print axioms talkx_zero_owner_rejected
+#print axioms talkx_mint_preserves_cap
+#print axioms talkx_mint_conserves_supply_diff
+end LeanVerify
